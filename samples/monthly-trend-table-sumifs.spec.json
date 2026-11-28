@@ -1,0 +1,14 @@
+{"file":"public/files/monthly-trend-table-sumifs.xlsx","checks":[
+{"sheet":"推移表","cell":"B2","expected":1010000},
+{"sheet":"推移表","cell":"C2","expected":840000},
+{"sheet":"推移表","cell":"D2","expected":1030000},
+{"sheet":"推移表","cell":"E2","expected":2880000},
+{"sheet":"推移表","cell":"C3","expected":400000},
+{"sheet":"推移表","cell":"C6","expected":19500},
+{"sheet":"推移表","cell":"B7","expected":1848000},
+{"sheet":"推移表","cell":"C7","expected":1679500},
+{"sheet":"推移表","cell":"D7","expected":1898500},
+{"sheet":"推移表","cell":"E7","expected":5426000},
+{"sheet":"推移表","cell":"B9","expected":5426000},
+{"sheet":"推移表","cell":"B10","expected":"一致"}
+]}
