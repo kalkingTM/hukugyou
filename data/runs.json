@@ -409,6 +409,25 @@
       "note": "SUMIFS+EDATEで科目別月別推移表。照合行つき。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ6。sourcesはSUMIFSのMS公式（check_articleがIFS(を誤検知したため）。広告なし。期限3日前は重複でスキップ",
       "id": 22,
       "at": "2026-11-28T22:15:51.641Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "簿記 貸倒引当金 差額補充法 Excel 計算",
+      "slug": "allowance-doubtful-difference-method",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "差額補充法の繰入/戻入をIF+ABSで自動判定。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ7。sourcesは国税庁5501（制度言及のため）。広告なし。チェックボックス灰色化は期限切れ行の記事と重複のためスキップ",
+      "id": 23,
+      "at": "2026-11-29T22:16:04.115Z"
     }
   ]
 }

@@ -1,0 +1,15 @@
+{"file":"public/files/allowance-doubtful-difference-method.xlsx","checks":[
+{"sheet":"計算表","cell":"D4","expected":84000},
+{"sheet":"計算表","cell":"D5","expected":21500},
+{"sheet":"計算表","cell":"D6","expected":105500},
+{"sheet":"計算表","cell":"B6","expected":10550000},
+{"sheet":"計算表","cell":"D9","expected":65500},
+{"sheet":"計算表","cell":"E9","expected":"貸倒引当金繰入額 / 貸倒引当金"},
+{"sheet":"計算表","cell":"F9","expected":65500},
+{"sheet":"計算表","cell":"D10","expected":-14500},
+{"sheet":"計算表","cell":"E10","expected":"貸倒引当金 / 貸倒引当金戻入"},
+{"sheet":"計算表","cell":"F10","expected":14500},
+{"sheet":"計算表","cell":"E11","expected":"仕訳なし"},
+{"sheet":"計算表","cell":"G9","expected":105500},
+{"sheet":"計算表","cell":"G10","expected":105500}
+]}
