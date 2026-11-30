@@ -428,6 +428,25 @@
       "note": "差額補充法の繰入/戻入をIF+ABSで自動判定。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ7。sourcesは国税庁5501（制度言及のため）。広告なし。チェックボックス灰色化は期限切れ行の記事と重複のためスキップ",
       "id": 23,
       "at": "2026-11-29T22:16:04.115Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel プルダウン 作り方 リスト 別シート",
+      "slug": "dropdown-list-other-sheet",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "入力規則+OFFSET/COUNTAで伸びるプルダウン、INDEX/MATCHで承認者自動表示。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ6。sources・広告なし",
+      "id": 24,
+      "at": "2026-11-30T22:15:52.697Z"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{"file":"public/files/dropdown-list-other-sheet.xlsx","checks":[
+{"sheet":"リスト","cell":"D2","expected":4},
+{"sheet":"入力","cell":"C2","expected":"佐藤"},
+{"sheet":"入力","cell":"C3","expected":"山田"},
+{"sheet":"入力","cell":"C4","expected":"鈴木"},
+{"sheet":"入力","cell":"C5","expected":"未登録"},
+{"sheet":"入力","cell":"E2","expected":"OK"},
+{"sheet":"入力","cell":"E5","expected":"一覧にない部署"},
+{"sheet":"入力","cell":"G2","expected":1}
+]}
