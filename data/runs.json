@@ -447,6 +447,25 @@
       "note": "入力規則+OFFSET/COUNTAで伸びるプルダウン、INDEX/MATCHで承認者自動表示。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ6。sources・広告なし",
       "id": 24,
       "at": "2026-11-30T22:15:52.697Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel プルダウン 連動 2段階",
+      "slug": "dropdown-dependent-two-level",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "OFFSET+MATCHで連動プルダウン、INDEX+COUNTIFで組合せ確認列。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ6。sources・広告なし",
+      "id": 25,
+      "at": "2026-12-01T22:15:17.069Z"
     }
   ]
 }

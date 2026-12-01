@@ -1,0 +1,10 @@
+{"file":"public/files/dropdown-dependent-two-level.xlsx","checks":[
+{"sheet":"リスト","cell":"A24","expected":3},
+{"sheet":"リスト","cell":"B24","expected":4},
+{"sheet":"リスト","cell":"C24","expected":2},
+{"sheet":"入力","cell":"E2","expected":"OK"},
+{"sheet":"入力","cell":"E3","expected":"OK"},
+{"sheet":"入力","cell":"E4","expected":"OK"},
+{"sheet":"入力","cell":"E5","expected":"組合せが違う"},
+{"sheet":"入力","cell":"G2","expected":1}
+]}
