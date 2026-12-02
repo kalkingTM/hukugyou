@@ -1,0 +1,11 @@
+{"file":"public/files/input-rule-halfwidth-fullwidth.xlsx","checks":[
+{"sheet":"入力","cell":"C2","expected":"OK"},
+{"sheet":"入力","cell":"D2","expected":"OK"},
+{"sheet":"入力","cell":"C3","expected":"全角が混ざっている"},
+{"sheet":"入力","cell":"D3","expected":"OK"},
+{"sheet":"入力","cell":"C4","expected":"OK"},
+{"sheet":"入力","cell":"D4","expected":"半角が混ざっている"},
+{"sheet":"入力","cell":"C5","expected":"OK"},
+{"sheet":"入力","cell":"D5","expected":"OK"},
+{"sheet":"入力","cell":"F2","expected":2}
+]}
