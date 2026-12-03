@@ -1,0 +1,9 @@
+{"file":"public/files/serial-number-row-delete.xlsx","checks":[
+{"sheet":"連番","cell":"A2","expected":1},
+{"sheet":"連番","cell":"A7","expected":6},
+{"sheet":"連番","cell":"D4","expected":3},
+{"sheet":"連番","cell":"D6","expected":4},
+{"sheet":"連番","cell":"D7","expected":5},
+{"sheet":"連番","cell":"E5","expected":3},
+{"sheet":"連番","cell":"E7","expected":5}
+]}

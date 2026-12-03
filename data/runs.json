@@ -485,6 +485,25 @@
       "note": "入力規則のユーザー設定+LENBで半角/全角を制限、確認列付き。self-review: 解決力8/正確さ7/独自性7/分かりやすさ7/薄さ7。LENBは日本語環境前提と明記。sources・広告なし",
       "id": 26,
       "at": "2026-12-02T22:16:29.461Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 連番 自動 行削除 ずれない",
+      "slug": "serial-number-row-delete",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "ROW関数・COUNTA・SUBTOTAL(103)の3種の連番。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ6。sources・広告なし",
+      "id": 27,
+      "at": "2026-12-03T22:15:30.056Z"
     }
   ]
 }
