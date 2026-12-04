@@ -504,6 +504,25 @@
       "note": "ROW関数・COUNTA・SUBTOTAL(103)の3種の連番。self-review: 解決力8/正確さ8/独自性7/分かりやすさ7/薄さ6。sources・広告なし",
       "id": 27,
       "at": "2026-12-03T22:15:30.056Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 当番表 ローテーション 自動",
+      "slug": "duty-roster-rotation",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "INDEX+MODで週替わり、NETWORKDAYSで平日日替わりの当番表。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 28,
+      "at": "2026-12-04T22:15:04.958Z"
     }
   ]
 }

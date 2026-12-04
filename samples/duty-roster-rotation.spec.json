@@ -1,0 +1,10 @@
+{"file":"public/files/duty-roster-rotation.xlsx","checks":[
+{"sheet":"当番表","cell":"B2","expected":"田中"},
+{"sheet":"当番表","cell":"B5","expected":"高橋"},
+{"sheet":"当番表","cell":"B6","expected":"田中"},
+{"sheet":"当番表","cell":"B7","expected":"佐藤"},
+{"sheet":"当番表","cell":"E2","expected":"田中"},
+{"sheet":"当番表","cell":"E5","expected":"高橋"},
+{"sheet":"当番表","cell":"E6","expected":"田中"},
+{"sheet":"当番表","cell":"E11","expected":"佐藤"}
+]}
