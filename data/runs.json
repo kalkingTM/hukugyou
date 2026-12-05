@@ -523,6 +523,25 @@
       "note": "INDEX+MODで週替わり、NETWORKDAYSで平日日替わりの当番表。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 28,
       "at": "2026-12-04T22:15:04.958Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 予定表 ガントチャート 条件付き書式",
+      "slug": "gantt-conditional-format",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "条件付き書式のAND式で横棒。土日・今日の色分け、SUMPRODUCTで棒の日数を検算。内訳 解決7/正確7/独自7/分かりやすさ8/薄さ7",
+      "id": 29,
+      "at": "2026-12-05T22:15:12.450Z"
     }
   ]
 }

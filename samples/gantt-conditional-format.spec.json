@@ -1,0 +1,7 @@
+{"file":"public/files/gantt-conditional-format.xlsx","checks":[
+{"sheet":"予定表","cell":"D2","expected":5},
+{"sheet":"予定表","cell":"D3","expected":7},
+{"sheet":"予定表","cell":"D6","expected":1},
+{"sheet":"予定表","cell":"D9","expected":19},
+{"sheet":"予定表","cell":"S1","expected":"2026-12-21"}
+]}
