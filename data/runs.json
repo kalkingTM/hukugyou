@@ -542,6 +542,25 @@
       "note": "条件付き書式のAND式で横棒。土日・今日の色分け、SUMPRODUCTで棒の日数を検算。内訳 解決7/正確7/独自7/分かりやすさ8/薄さ7",
       "id": 29,
       "at": "2026-12-05T22:15:12.450Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 進捗率 計算 完了数",
+      "slug": "progress-rate-completed-count",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "COUNTIF/COUNTAで件数ベース、SUMIFSで工数ベースの進捗率、担当者別はCOUNTIFS。内訳 解決7/正確7/独自7/分かりやすさ8/薄さ7",
+      "id": 30,
+      "at": "2026-12-06T22:14:55.735Z"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{"file":"public/files/progress-rate-completed-count.xlsx","checks":[
+{"sheet":"進捗表","cell":"G2","expected":8},
+{"sheet":"進捗表","cell":"G3","expected":4},
+{"sheet":"進捗表","cell":"G4","expected":0.5},
+{"sheet":"進捗表","cell":"G5","expected":0.5555555556},
+{"sheet":"進捗表","cell":"G8","expected":2},
+{"sheet":"進捗表","cell":"H8","expected":2},
+{"sheet":"進捗表","cell":"I8","expected":1},
+{"sheet":"進捗表","cell":"I9","expected":0.5},
+{"sheet":"進捗表","cell":"I10","expected":0}
+]}
