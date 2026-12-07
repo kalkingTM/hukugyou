@@ -1,0 +1,12 @@
+{"file":"public/files/duplicate-check-countif-color.xlsx","checks":[
+{"sheet":"顧客リスト","cell":"C2","expected":1},
+{"sheet":"顧客リスト","cell":"C3","expected":3},
+{"sheet":"顧客リスト","cell":"C4","expected":2},
+{"sheet":"顧客リスト","cell":"D3","expected":null},
+{"sheet":"顧客リスト","cell":"D5","expected":"重複"},
+{"sheet":"顧客リスト","cell":"D10","expected":"重複"},
+{"sheet":"顧客リスト","cell":"G2","expected":10},
+{"sheet":"顧客リスト","cell":"G3","expected":5},
+{"sheet":"顧客リスト","cell":"G4","expected":3},
+{"sheet":"顧客リスト","cell":"G5","expected":7}
+]}

@@ -561,6 +561,25 @@
       "note": "COUNTIF/COUNTAで件数ベース、SUMIFSで工数ベースの進捗率、担当者別はCOUNTIFS。内訳 解決7/正確7/独自7/分かりやすさ8/薄さ7",
       "id": 30,
       "at": "2026-12-06T22:14:55.735Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 重複 チェック 色 COUNTIF",
+      "slug": "duplicate-check-countif-color",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "COUNTIFと条件付き書式で重複行に色、2回目以降の印、SUMPRODUCTで重複除外件数。先頭ネタUNIQUEは検証環境が非対応のため見送り。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 31,
+      "at": "2026-12-07T22:15:06.245Z"
     }
   ]
 }
