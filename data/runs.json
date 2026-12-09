@@ -599,6 +599,25 @@
       "note": "新旧名簿を社員番号でCOUNTIF/INDEX+MATCH比較し追加・部署変更・消えた人を判定。XLOOKUPは使わずsources不要に。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 32,
       "at": "2026-12-08T22:15:05.868Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 文字列 分割 区切り 関数",
+      "slug": "split-name-delimiter",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "氏名を全角/半角スペース混在でも姓名に分割、REPT+SUBSTITUTEで3項目以上に分割。TEXTSPLITは扱わずsources不要に。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 33,
+      "at": "2026-12-09T22:14:58.963Z"
     }
   ]
 }

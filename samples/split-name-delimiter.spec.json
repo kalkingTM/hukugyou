@@ -1,0 +1,15 @@
+{"file":"public/files/split-name-delimiter.xlsx","checks":[
+{"sheet":"氏名分割","cell":"B2","expected":"山田"},
+{"sheet":"氏名分割","cell":"C2","expected":"太郎"},
+{"sheet":"氏名分割","cell":"B3","expected":"佐藤"},
+{"sheet":"氏名分割","cell":"C3","expected":"花子"},
+{"sheet":"氏名分割","cell":"B4","expected":"鈴木一郎"},
+{"sheet":"氏名分割","cell":"D4","expected":"区切りなし"},
+{"sheet":"氏名分割","cell":"C6","expected":"健"},
+{"sheet":"氏名分割","cell":"D5","expected":"OK"},
+{"sheet":"区切り文字で分割","cell":"A2","expected":"T01"},
+{"sheet":"区切り文字で分割","cell":"B2","expected":"東京"},
+{"sheet":"区切り文字で分割","cell":"C3","expected":"総務"},
+{"sheet":"区切り文字で分割","cell":"D4","expected":"小林"},
+{"sheet":"区切り文字で分割","cell":"B4","expected":"名古屋"}
+]}
