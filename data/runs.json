@@ -618,6 +618,25 @@
       "note": "氏名を全角/半角スペース混在でも姓名に分割、REPT+SUBSTITUTEで3項目以上に分割。TEXTSPLITは扱わずsources不要に。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 33,
       "at": "2026-12-09T22:14:58.963Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 住所 都道府県 抽出",
+      "slug": "address-prefecture-extract",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "UNIQUEは検証エンジン未対応のため見送り、次のネタに変更。LEFT+IFで4文字県名に対応、47都道府県照合で要確認を検出。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 34,
+      "at": "2026-12-10T22:15:21.043Z"
     }
   ]
 }
