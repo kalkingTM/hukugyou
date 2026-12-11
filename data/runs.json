@@ -637,6 +637,25 @@
       "note": "UNIQUEは検証エンジン未対応のため見送り、次のネタに変更。LEFT+IFで4文字県名に対応、47都道府県照合で要確認を検出。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 34,
       "at": "2026-12-10T22:15:21.043Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 全角 半角 統一 関数",
+      "slug": "zenkaku-hankaku-unify-asc-jis",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "ASC/JISで半角・全角をそろえ、VALUE(ASC)で全角数字を数値化。濁点カナの文字数増加に言及。sources不要。内訳 解決7/正確8/独自7/分かりやすさ7/薄さ7",
+      "id": 35,
+      "at": "2026-12-11T22:15:07.608Z"
     }
   ]
 }

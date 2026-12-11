@@ -1,0 +1,13 @@
+{"file":"public/files/zenkaku-hankaku-unify-asc-jis.xlsx","checks":[
+{"sheet":"文字をそろえる","cell":"B2","expected":"AB-123"},
+{"sheet":"文字をそろえる","cell":"C3","expected":"ＡＢ－１２３"},
+{"sheet":"文字をそろえる","cell":"C4","expected":"ａｂ－１２３"},
+{"sheet":"文字をそろえる","cell":"C5","expected":"アイウ"},
+{"sheet":"文字をそろえる","cell":"B6","expected":"ﾔﾏﾀﾞ"},
+{"sheet":"文字をそろえる","cell":"B7","expected":"ｶﾞｸｾｲ"},
+{"sheet":"文字をそろえる","cell":"C8","expected":"バナナ"},
+{"sheet":"文字をそろえる","cell":"D2","expected":"違う"},
+{"sheet":"文字をそろえる","cell":"D3","expected":"同じ"},
+{"sheet":"文字をそろえる","cell":"G2","expected":123},
+{"sheet":"文字をそろえる","cell":"G6","expected":174}
+]}
