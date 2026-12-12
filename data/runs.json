@@ -656,6 +656,25 @@
       "note": "ASC/JISで半角・全角をそろえ、VALUE(ASC)で全角数字を数値化。濁点カナの文字数増加に言及。sources不要。内訳 解決7/正確8/独自7/分かりやすさ7/薄さ7",
       "id": 35,
       "at": "2026-12-11T22:15:07.608Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel スペース 削除 TRIM 全角",
+      "slug": "space-remove-trim-fullwidth",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "TRIMでは全角・改行しないスペースが消えないためSUBSTITUTE+UNICHARで対応。COUNTIFで照合ずれを実演。UNICHARのバージョンはsources付き。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 36,
+      "at": "2026-12-12T22:15:01.386Z"
     }
   ]
 }

@@ -1,0 +1,14 @@
+{"file":"public/files/space-remove-trim-fullwidth.xlsx","checks":[
+{"sheet":"スペースを消す","cell":"B2","expected":"山田 太郎"},
+{"sheet":"スペースを消す","cell":"B3","expected":"佐藤 花子"},
+{"sheet":"スペースを消す","cell":"B4","expected":"鈴木　次郎"},
+{"sheet":"スペースを消す","cell":"C4","expected":"鈴木 次郎"},
+{"sheet":"スペースを消す","cell":"C5","expected":"高橋 美咲"},
+{"sheet":"スペースを消す","cell":"C6","expected":"中村 健"},
+{"sheet":"スペースを消す","cell":"D5","expected":"高橋美咲"},
+{"sheet":"スペースを消す","cell":"D7","expected":"東京支店"},
+{"sheet":"スペースを消す","cell":"E2","expected":7},
+{"sheet":"スペースを消す","cell":"F2","expected":4},
+{"sheet":"スペースを消す","cell":"I2","expected":0},
+{"sheet":"スペースを消す","cell":"J2","expected":1}
+]}
