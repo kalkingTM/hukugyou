@@ -675,6 +675,25 @@
       "note": "TRIMでは全角・改行しないスペースが消えないためSUBSTITUTE+UNICHARで対応。COUNTIFで照合ずれを実演。UNICHARのバージョンはsources付き。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 36,
       "at": "2026-12-12T22:15:01.386Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel ハイフン 削除 電話番号",
+      "slug": "phone-hyphen-remove-add",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "SUBSTITUTEで全角ハイフン・長音記号も対応。桁数でハイフンを付け直し、決められない番号は要確認。郵便番号も同様。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 37,
+      "at": "2026-12-13T22:15:05.988Z"
     }
   ]
 }
