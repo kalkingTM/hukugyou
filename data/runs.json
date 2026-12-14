@@ -694,6 +694,25 @@
       "note": "SUBSTITUTEで全角ハイフン・長音記号も対応。桁数でハイフンを付け直し、決められない番号は要確認。郵便番号も同様。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 37,
       "at": "2026-12-13T22:15:05.988Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 0 消える 先頭 ゼロ 表示",
+      "slug": "leading-zero-keep-display",
+      "status": "published",
+      "score": 36,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "TEXT/RIGHT/表示形式の違いと、消えた電話番号の付け直し。一般的な技法のためsourcesなし。内訳 解決7/正確8/独自7/分かりやすさ7/薄さ7",
+      "id": 38,
+      "at": "2026-12-14T22:14:58.355Z"
     }
   ]
 }

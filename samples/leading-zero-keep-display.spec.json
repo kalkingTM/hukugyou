@@ -1,0 +1,14 @@
+{"file":"public/files/leading-zero-keep-display.xlsx","checks":[
+{"sheet":"社員番号","cell":"B2","expected":"00123"},
+{"sheet":"社員番号","cell":"B3","expected":"04567"},
+{"sheet":"社員番号","cell":"B4","expected":"00089"},
+{"sheet":"社員番号","cell":"B5","expected":"12345"},
+{"sheet":"社員番号","cell":"C2","expected":"00123"},
+{"sheet":"社員番号","cell":"C6","expected":"00007"},
+{"sheet":"社員番号","cell":"D2","expected":5},
+{"sheet":"社員番号","cell":"E2","expected":123},
+{"sheet":"電話番号","cell":"B2","expected":"0312345678"},
+{"sheet":"電話番号","cell":"B3","expected":"09012345678"},
+{"sheet":"電話番号","cell":"B4","expected":"0667890123"},
+{"sheet":"電話番号","cell":"C3","expected":11}
+]}
