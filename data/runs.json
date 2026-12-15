@@ -713,6 +713,25 @@
       "note": "TEXT/RIGHT/表示形式の違いと、消えた電話番号の付け直し。一般的な技法のためsourcesなし。内訳 解決7/正確8/独自7/分かりやすさ7/薄さ7",
       "id": 38,
       "at": "2026-12-14T22:14:58.355Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 文字列 数値 変換 計算できない",
+      "slug": "text-number-convert-value",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "文字列の数値をVALUE/SUBSTITUTE/ASCで数値化。UNICHARのバージョン差のためMS公式をsourcesに。内訳 解決7/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 39,
+      "at": "2026-12-15T22:15:25.033Z"
     }
   ]
 }
