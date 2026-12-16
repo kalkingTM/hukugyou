@@ -1,0 +1,13 @@
+{"file":"public/files/date-text-8digit-convert.xlsx","checks":[
+{"sheet":"8桁の数字","cell":"B2","expected":"2026-11-08"},
+{"sheet":"8桁の数字","cell":"B4","expected":"2026-12-01"},
+{"sheet":"8桁の数字","cell":"B5","expected":"2027-01-05"},
+{"sheet":"8桁の数字","cell":"C2","expected":true},
+{"sheet":"8桁の数字","cell":"D2","expected":"日"},
+{"sheet":"8桁の数字","cell":"D6","expected":"木"},
+{"sheet":"区切り付きの文字列","cell":"B2","expected":"2026-11-08"},
+{"sheet":"区切り付きの文字列","cell":"B3","expected":"2026-11-15"},
+{"sheet":"区切り付きの文字列","cell":"B5","expected":"2027-01-05"},
+{"sheet":"区切り付きの文字列","cell":"C4","expected":true},
+{"sheet":"集計","cell":"B8","expected":3000}
+]}
