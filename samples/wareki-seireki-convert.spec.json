@@ -1,0 +1,95 @@
+{
+"file": "public/files/wareki-seireki-convert.xlsx",
+"checks": [
+{
+"sheet": "西暦→和暦",
+"cell": "B2",
+"expected": "令和"
+},
+{
+"sheet": "西暦→和暦",
+"cell": "C2",
+"expected": 8
+},
+{
+"sheet": "西暦→和暦",
+"cell": "D2",
+"expected": "令和8年12月18日"
+},
+{
+"sheet": "西暦→和暦",
+"cell": "D3",
+"expected": "令和元年5月1日"
+},
+{
+"sheet": "西暦→和暦",
+"cell": "D4",
+"expected": "平成31年4月30日"
+},
+{
+"sheet": "西暦→和暦",
+"cell": "D5",
+"expected": "平成元年1月8日"
+},
+{
+"sheet": "西暦→和暦",
+"cell": "D6",
+"expected": "昭和64年1月7日"
+},
+{
+"sheet": "西暦→和暦",
+"cell": "B7",
+"expected": "対象外"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "B2",
+"expected": "令和"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "D2",
+"expected": 2026
+},
+{
+"sheet": "和暦→西暦",
+"cell": "E2",
+"expected": "2026-12-18"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "E3",
+"expected": "2019-05-01"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "E4",
+"expected": "2019-04-30"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "E5",
+"expected": "1989-01-08"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "E6",
+"expected": "1989-01-07"
+},
+{
+"sheet": "和暦→西暦",
+"cell": "F2",
+"expected": true
+},
+{
+"sheet": "和暦→西暦",
+"cell": "F6",
+"expected": true
+},
+{
+"sheet": "和暦→西暦",
+"cell": "F7",
+"expected": false
+}
+]
+}

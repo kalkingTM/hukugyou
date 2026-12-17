@@ -751,6 +751,25 @@
       "note": "8桁数字・ドット区切りをDATE/LEFT/MID/RIGHTで日付化。一般的技法のためsourcesなし。内訳 解決7/正確8/独自7/分かりやすさ7/薄さ7",
       "id": 40,
       "at": "2026-12-16T22:05:13.414Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 和暦 西暦 変換 令和",
+      "slug": "wareki-seireki-convert",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "元号表+LOOKUP/VLOOKUPで相互変換、改元日も判定。元号データのため政令・内閣府をsourcesに。TEXT(ggge)はLibreOfficeで検証不能なため数式として載せず表示形式の案内にとどめた。内訳 解決8/正確8/独自8/分かりやすさ7/薄さ6",
+      "id": 41,
+      "at": "2026-12-17T22:05:30.099Z"
     }
   ]
 }
