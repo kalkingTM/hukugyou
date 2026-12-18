@@ -1,0 +1,80 @@
+{
+ "file": "public/files/transpose-rows-columns.xlsx",
+ "checks": [
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "A1",
+   "expected": "商品"
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "B1",
+   "expected": "ボールペン"
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "D1",
+   "expected": "クリアファイル"
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "A2",
+   "expected": "4月"
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "B2",
+   "expected": 120
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "C3",
+   "expected": 95
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "D5",
+   "expected": 190
+  },
+  {
+   "sheet": "TRANSPOSEで入れ替え",
+   "cell": "A1",
+   "expected": "商品"
+  },
+  {
+   "sheet": "TRANSPOSEで入れ替え",
+   "cell": "C1",
+   "expected": "ノート"
+  },
+  {
+   "sheet": "TRANSPOSEで入れ替え",
+   "cell": "B4",
+   "expected": 110
+  },
+  {
+   "sheet": "TRANSPOSEで入れ替え",
+   "cell": "D3",
+   "expected": 180
+  },
+  {
+   "sheet": "TRANSPOSEで入れ替え",
+   "cell": "D5",
+   "expected": 190
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "B7",
+   "expected": 515
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "C7",
+   "expected": 330
+  },
+  {
+   "sheet": "INDEXで入れ替え",
+   "cell": "D7",
+   "expected": 780
+  }
+ ]
+}

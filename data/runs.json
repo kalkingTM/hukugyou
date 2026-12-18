@@ -770,6 +770,25 @@
       "note": "元号表+LOOKUP/VLOOKUPで相互変換、改元日も判定。元号データのため政令・内閣府をsourcesに。TEXT(ggge)はLibreOfficeで検証不能なため数式として載せず表示形式の案内にとどめた。内訳 解決8/正確8/独自8/分かりやすさ7/薄さ6",
       "id": 41,
       "at": "2026-12-17T22:05:30.099Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 縦 横 入れ替え 関数",
+      "slug": "transpose-rows-columns",
+      "status": "published",
+      "score": 38,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "TRANSPOSE(スピル/Ctrl+Shift+Enter)・貼り付け入れ替え・INDEXの3方式。版差のためMS公式をsourcesに。FILTER/SORT系はLibreOffice 24.2で検証不能のため後回し。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 42,
+      "at": "2026-12-18T22:05:31.674Z"
     }
   ]
 }
