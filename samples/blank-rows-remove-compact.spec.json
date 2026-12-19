@@ -1,0 +1,70 @@
+{
+ "file": "public/files/blank-rows-remove-compact.xlsx",
+ "checks": [
+  {
+   "sheet": "元データ",
+   "cell": "D2",
+   "expected": 1
+  },
+  {
+   "sheet": "元データ",
+   "cell": "D3",
+   "expected": 2
+  },
+  {
+   "sheet": "元データ",
+   "cell": "D4",
+   "expected": null
+  },
+  {
+   "sheet": "元データ",
+   "cell": "D5",
+   "expected": 3
+  },
+  {
+   "sheet": "元データ",
+   "cell": "D8",
+   "expected": 4
+  },
+  {
+   "sheet": "元データ",
+   "cell": "D12",
+   "expected": 7
+  },
+  {
+   "sheet": "元データ",
+   "cell": "G1",
+   "expected": 4
+  },
+  {
+   "sheet": "詰めた表",
+   "cell": "A4",
+   "expected": "A003"
+  },
+  {
+   "sheet": "詰めた表",
+   "cell": "B4",
+   "expected": "鈴木"
+  },
+  {
+   "sheet": "詰めた表",
+   "cell": "C6",
+   "expected": 7200
+  },
+  {
+   "sheet": "詰めた表",
+   "cell": "A8",
+   "expected": "A007"
+  },
+  {
+   "sheet": "詰めた表",
+   "cell": "A9",
+   "expected": null
+  },
+  {
+   "sheet": "詰めた表",
+   "cell": "F1",
+   "expected": 28200
+  }
+ ]
+}

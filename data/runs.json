@@ -789,6 +789,25 @@
       "note": "TRANSPOSE(スピル/Ctrl+Shift+Enter)・貼り付け入れ替え・INDEXの3方式。版差のためMS公式をsourcesに。FILTER/SORT系はLibreOffice 24.2で検証不能のため後回し。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 42,
       "at": "2026-12-18T22:05:31.674Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 空白行 削除 まとめて",
+      "slug": "blank-rows-remove-compact",
+      "status": "published",
+      "score": 39,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "FILTER/SORTはLibreOffice 24.2で検証不可のため後回しにし、検証可能な空白行の記事を先に公開",
+      "id": 43,
+      "at": "2026-12-19T22:05:12.102Z"
     }
   ]
 }
