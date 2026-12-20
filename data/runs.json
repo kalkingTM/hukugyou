@@ -808,6 +808,25 @@
       "note": "FILTER/SORTはLibreOffice 24.2で検証不可のため後回しにし、検証可能な空白行の記事を先に公開",
       "id": 43,
       "at": "2026-12-19T22:05:12.102Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 担当者別 件数 COUNTIFS",
+      "slug": "countifs-by-person-status",
+      "status": "published",
+      "score": 38,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "COUNTIFSのクロス集計・範囲指定・以外の数え方。FILTER/SORT系はLibreOffice検証不可のため後回しにし検証可能な題材を選択。チェッカーの部分一致(IFS)に合わせMS公式をsourcesに。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 44,
+      "at": "2026-12-20T22:05:05.572Z"
     }
   ]
 }

@@ -1,0 +1,95 @@
+{
+ "file": "public/files/countifs-by-person-status.xlsx",
+ "checks": [
+  {
+   "sheet": "集計",
+   "cell": "B2",
+   "expected": 1
+  },
+  {
+   "sheet": "集計",
+   "cell": "C2",
+   "expected": 2
+  },
+  {
+   "sheet": "集計",
+   "cell": "D2",
+   "expected": 2
+  },
+  {
+   "sheet": "集計",
+   "cell": "E2",
+   "expected": 5
+  },
+  {
+   "sheet": "集計",
+   "cell": "B3",
+   "expected": 1
+  },
+  {
+   "sheet": "集計",
+   "cell": "C3",
+   "expected": 1
+  },
+  {
+   "sheet": "集計",
+   "cell": "D3",
+   "expected": 2
+  },
+  {
+   "sheet": "集計",
+   "cell": "E3",
+   "expected": 4
+  },
+  {
+   "sheet": "集計",
+   "cell": "B4",
+   "expected": 1
+  },
+  {
+   "sheet": "集計",
+   "cell": "C4",
+   "expected": 1
+  },
+  {
+   "sheet": "集計",
+   "cell": "D4",
+   "expected": 1
+  },
+  {
+   "sheet": "集計",
+   "cell": "E5",
+   "expected": 12
+  },
+  {
+   "sheet": "集計",
+   "cell": "B5",
+   "expected": 3
+  },
+  {
+   "sheet": "集計",
+   "cell": "C5",
+   "expected": 4
+  },
+  {
+   "sheet": "集計",
+   "cell": "D5",
+   "expected": 5
+  },
+  {
+   "sheet": "集計",
+   "cell": "E7",
+   "expected": 2
+  },
+  {
+   "sheet": "集計",
+   "cell": "E8",
+   "expected": 3
+  },
+  {
+   "sheet": "集計",
+   "cell": "E9",
+   "expected": 4
+  }
+ ]
+}
