@@ -1,0 +1,110 @@
+{
+ "file": "public/files/email-format-check-formula.xlsx",
+ "checks": [
+  {
+   "sheet": "チェック",
+   "cell": "C2",
+   "expected": "OK"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C3",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C4",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C5",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C6",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C7",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C8",
+   "expected": "OK"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C9",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C10",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C11",
+   "expected": "OK"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C12",
+   "expected": "OK"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "C13",
+   "expected": "要確認"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "G1",
+   "expected": 4
+  },
+  {
+   "sheet": "チェック",
+   "cell": "G2",
+   "expected": 8
+  },
+  {
+   "sheet": "チェック",
+   "cell": "B5",
+   "expected": 2
+  },
+  {
+   "sheet": "チェック",
+   "cell": "D3",
+   "expected": "@の後ろにドメインの . がない"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "D4",
+   "expected": "@がない"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "D5",
+   "expected": "@が2つ以上"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "D6",
+   "expected": "スペースが入っている"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "D9",
+   "expected": "@の前が空"
+  },
+  {
+   "sheet": "チェック",
+   "cell": "D13",
+   "expected": "スペースが入っている"
+  }
+ ]
+}

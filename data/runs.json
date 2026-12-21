@@ -827,6 +827,25 @@
       "note": "COUNTIFSのクロス集計・範囲指定・以外の数え方。FILTER/SORT系はLibreOffice検証不可のため後回しにし検証可能な題材を選択。チェッカーの部分一致(IFS)に合わせMS公式をsourcesに。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 44,
       "at": "2026-12-20T22:05:05.572Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel メールアドレス 形式 チェック",
+      "slug": "email-format-check-formula",
+      "status": "published",
+      "score": 38,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "AND/FIND/SUBSTITUTEで形の崩れを判定し理由も表示。実在確認はできない旨を明記。FILTER/SORT系は検証不可のため見送り。内訳 解決8/正確8/独自8/分かりやすさ7/薄さ7",
+      "id": 45,
+      "at": "2026-12-21T22:17:58.875Z"
     }
   ]
 }
