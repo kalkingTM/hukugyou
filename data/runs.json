@@ -846,6 +846,25 @@
       "note": "AND/FIND/SUBSTITUTEで形の崩れを判定し理由も表示。実在確認はできない旨を明記。FILTER/SORT系は検証不可のため見送り。内訳 解決8/正確8/独自8/分かりやすさ7/薄さ7",
       "id": 45,
       "at": "2026-12-21T22:17:58.875Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 前年比 計算 増減率",
+      "slug": "yoy-growth-rate-percent",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "前年比と増減率の違い・前年0のIF回避・▲の表示形式。FILTER/SORT系はLibreOffice 24.2で検証不可のため見送り。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ6",
+      "id": 46,
+      "at": "2026-12-22T22:05:08.359Z"
     }
   ]
 }

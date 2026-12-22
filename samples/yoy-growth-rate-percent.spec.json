@@ -1,0 +1,14 @@
+{"file":"public/files/yoy-growth-rate-percent.xlsx","checks":[
+{"sheet":"前年比","cell":"D2","expected":150000},
+{"sheet":"前年比","cell":"E2","expected":1.125},
+{"sheet":"前年比","cell":"F2","expected":0.125},
+{"sheet":"前年比","cell":"F3","expected":-0.05},
+{"sheet":"前年比","cell":"D3","expected":-49000},
+{"sheet":"前年比","cell":"F4","expected":0},
+{"sheet":"前年比","cell":"F5","expected":"-"},
+{"sheet":"前年比","cell":"F6","expected":-1},
+{"sheet":"前年比","cell":"B7","expected":3250000},
+{"sheet":"前年比","cell":"C7","expected":3051000},
+{"sheet":"前年比","cell":"D7","expected":-199000},
+{"sheet":"前年比","cell":"E7","expected":0.9387692307692308}
+]}
