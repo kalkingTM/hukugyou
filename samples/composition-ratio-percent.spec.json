@@ -1,0 +1,11 @@
+{"file":"public/files/composition-ratio-percent.xlsx","checks":[
+{"sheet":"構成比","cell":"B8","expected":1460000},
+{"sheet":"構成比","cell":"C2","expected":0.39383561643835616},
+{"sheet":"構成比","cell":"C8","expected":1},
+{"sheet":"構成比","cell":"D2","expected":0.394},
+{"sheet":"構成比","cell":"D3","expected":0.301},
+{"sheet":"構成比","cell":"D4","expected":0.038},
+{"sheet":"構成比","cell":"D8","expected":1.001},
+{"sheet":"構成比","cell":"E2","expected":0.393},
+{"sheet":"構成比","cell":"E8","expected":1}
+]}
