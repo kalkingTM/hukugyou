@@ -884,6 +884,25 @@
       "note": "構成比の$固定・合計0回避・表示丸めで100.1%になる場合の調整。SUMIFS系2件は既存記事と重複でスキップ。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 47,
       "at": "2026-12-23T22:05:22.437Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 結合セル 解除 埋める",
+      "slug": "merged-cells-unmerge-fill",
+      "status": "published",
+      "score": 38,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "結合解除後の空白をジャンプ→空白セル選択で埋める操作と、IF数式で埋める方法。FILTER/SORT/VSTACKは検証不可のため見送り。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 48,
+      "at": "2026-12-24T22:05:08.744Z"
     }
   ]
 }

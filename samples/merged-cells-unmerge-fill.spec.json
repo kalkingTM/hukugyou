@@ -1,0 +1,9 @@
+{"file":"public/files/merged-cells-unmerge-fill.xlsx","checks":[
+{"sheet":"埋める","cell":"D2","expected":"営業部"},
+{"sheet":"埋める","cell":"D4","expected":"営業部"},
+{"sheet":"埋める","cell":"D6","expected":"総務部"},
+{"sheet":"埋める","cell":"D9","expected":"製造部"},
+{"sheet":"埋める","cell":"G2","expected":295000},
+{"sheet":"埋める","cell":"G3","expected":105000},
+{"sheet":"埋める","cell":"G4","expected":330000}
+]}
