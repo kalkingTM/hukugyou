@@ -903,6 +903,26 @@
       "note": "結合解除後の空白をジャンプ→空白セル選択で埋める操作と、IF数式で埋める方法。FILTER/SORT/VSTACKは検証不可のため見送り。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 48,
       "at": "2026-12-24T22:05:08.744Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 小口現金 出納帳 残高 自動",
+      "slug": "petty-cash-book-balance",
+      "status": "published",
+      "score": 37,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "前の残高+入金-出金のIF式、空白行の非表示、マイナス残高の色付け、実際の現金との差異チェック。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ6",
+      "fix": null,
+      "id": 49,
+      "at": "2026-12-25T22:05:13.664Z"
     }
   ]
 }

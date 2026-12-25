@@ -1,0 +1,14 @@
+{"file":"public/files/petty-cash-book-balance.xlsx","checks":[
+{"sheet":"出納帳","cell":"E2","expected":50000},
+{"sheet":"出納帳","cell":"E3","expected":48720},
+{"sheet":"出納帳","cell":"E4","expected":46320},
+{"sheet":"出納帳","cell":"E5","expected":66320},
+{"sheet":"出納帳","cell":"E6","expected":62670},
+{"sheet":"出納帳","cell":"E7","expected":60690},
+{"sheet":"出納帳","cell":"E8","expected":59590},
+{"sheet":"出納帳","cell":"H2","expected":59590},
+{"sheet":"出納帳","cell":"H4","expected":-590},
+{"sheet":"出納帳","cell":"H5","expected":"差異あり"},
+{"sheet":"出納帳","cell":"H7","expected":70000},
+{"sheet":"出納帳","cell":"H8","expected":10410}
+]}
