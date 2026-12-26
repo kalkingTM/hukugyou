@@ -923,6 +923,25 @@
       "fix": null,
       "id": 49,
       "at": "2026-12-25T22:05:13.664Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 順位 RANK 同点",
+      "slug": "rank-tie-handling",
+      "status": "published",
+      "score": 38,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "RANKの同順位、RANK.AVG、COUNTIFによる連番、COUNTIFSの部署内順位。FILTER/SORT/VSTACKは検証不可のため見送り。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 50,
+      "at": "2026-12-26T22:05:34.663Z"
     }
   ]
 }
