@@ -942,6 +942,25 @@
       "note": "RANKの同順位、RANK.AVG、COUNTIFによる連番、COUNTIFSの部署内順位。FILTER/SORT/VSTACKは検証不可のため見送り。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 50,
       "at": "2026-12-26T22:05:34.663Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 累計 計算 行ごと",
+      "slug": "running-total-cumulative",
+      "status": "published",
+      "score": 38,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "SUM範囲固定の累計、SUMIFの担当者別、SUMIFSの月リセット、空白行の空欄化。FILTER/SORT/VSTACKは検証不可のため見送り。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
+      "id": 51,
+      "at": "2026-12-27T22:05:18.883Z"
     }
   ]
 }

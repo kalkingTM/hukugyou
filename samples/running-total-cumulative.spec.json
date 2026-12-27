@@ -1,0 +1,14 @@
+{"file":"public/files/running-total-cumulative.xlsx","checks":[
+{"sheet":"累計","cell":"D2","expected":12000},
+{"sheet":"累計","cell":"D3","expected":20500},
+{"sheet":"累計","cell":"D5","expected":41500},
+{"sheet":"累計","cell":"D10","expected":86500},
+{"sheet":"累計","cell":"E4","expected":27000},
+{"sheet":"累計","cell":"E6","expected":18000},
+{"sheet":"累計","cell":"E8","expected":13000},
+{"sheet":"累計","cell":"E10","expected":42500},
+{"sheet":"累計","cell":"F5","expected":41500},
+{"sheet":"累計","cell":"F6","expected":9500},
+{"sheet":"累計","cell":"F7","expected":20500},
+{"sheet":"累計","cell":"F10","expected":45000}
+]}
