@@ -1,0 +1,14 @@
+{"file":"public/files/bank-csv-in-out-split.xlsx","checks":[
+{"sheet":"符号付き型","cell":"E3","expected":330000},
+{"sheet":"符号付き型","cell":"F4","expected":110000},
+{"sheet":"符号付き型","cell":"F9","expected":42350},
+{"sheet":"符号付き型","cell":"G5","expected":"OK"},
+{"sheet":"符号付き型","cell":"C11","expected":550000},
+{"sheet":"符号付き型","cell":"C12","expected":183150},
+{"sheet":"符号付き型","cell":"C13","expected":866850},
+{"sheet":"符号付き型","cell":"C15","expected":"一致"},
+{"sheet":"区分型","cell":"E2","expected":330000},
+{"sheet":"区分型","cell":"F3","expected":110000},
+{"sheet":"区分型","cell":"D7","expected":550000},
+{"sheet":"区分型","cell":"D8","expected":118800}
+]}
