@@ -980,6 +980,25 @@
       "note": "符号付き金額型と区分型のIFでの入出金分割、残高連続チェック、SUMIF検算。FILTER/SORT/VSTACK/CSV文字化け/PHONETICは検証不可のためスキップ。内訳 解決8/正確8/独自7/分かりやすさ8/薄さ7",
       "id": 52,
       "at": "2026-12-28T22:05:15.397Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 上位5件 抽出 関数",
+      "slug": "top5-extract-large-index",
+      "status": "published",
+      "score": 40,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "解決8/正確9/独自7/分かりやすさ8/薄さ8",
+      "id": 53,
+      "at": "2026-12-29T22:05:11.687Z"
     }
   ]
 }

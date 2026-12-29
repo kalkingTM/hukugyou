@@ -1,0 +1,16 @@
+{"file":"public/files/top5-extract-large-index.xlsx","checks":[
+{"sheet":"売上","cell":"C2","expected":3},
+{"sheet":"売上","cell":"C3","expected":4},
+{"sheet":"売上","cell":"C6","expected":5},
+{"sheet":"売上","cell":"C10","expected":6},
+{"sheet":"売上","cell":"F2","expected":"鈴木"},
+{"sheet":"売上","cell":"G2","expected":610000},
+{"sheet":"売上","cell":"F3","expected":"山本"},
+{"sheet":"売上","cell":"F4","expected":"田中"},
+{"sheet":"売上","cell":"F5","expected":"佐藤"},
+{"sheet":"売上","cell":"F6","expected":"伊藤"},
+{"sheet":"売上","cell":"G6","expected":480000},
+{"sheet":"売上","cell":"H5","expected":480000},
+{"sheet":"売上","cell":"H6","expected":480000},
+{"sheet":"売上","cell":"G8","expected":2665000}
+]}
