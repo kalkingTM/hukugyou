@@ -999,6 +999,25 @@
       "note": "解決8/正確9/独自7/分かりやすさ8/薄さ8",
       "id": 53,
       "at": "2026-12-29T22:05:11.687Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 平均 0を除く AVERAGEIF",
+      "slug": "averageif-exclude-zero",
+      "status": "published",
+      "score": 39,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "解決8/正確8/独自8/分かりやすさ8/薄さ7",
+      "id": 54,
+      "at": "2026-12-30T22:05:22.129Z"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{"file":"public/files/averageif-exclude-zero.xlsx","checks":[
+{"sheet":"売上","cell":"F2","expected":37000},
+{"sheet":"売上","cell":"F3","expected":52857},
+{"sheet":"売上","cell":"F4","expected":7},
+{"sheet":"売上","cell":"F5","expected":50750},
+{"sheet":"売上","cell":"F6","expected":55667},
+{"sheet":"売上","cell":"F7","expected":"該当なし"}
+]}
