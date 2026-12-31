@@ -1018,6 +1018,25 @@
       "note": "解決8/正確8/独自8/分かりやすさ8/薄さ7",
       "id": 54,
       "at": "2026-12-30T22:05:22.129Z"
+    },
+    {
+      "source": "routine",
+      "keyword": "Excel 加重平均 SUMPRODUCT",
+      "slug": "weighted-average-sumproduct",
+      "status": "published",
+      "score": 39,
+      "stages": {
+        "select": "ok",
+        "write": "ok",
+        "verify": "ok",
+        "check": "ok",
+        "review": "pass",
+        "publish": "ok"
+      },
+      "reasons": [],
+      "note": "解決8/正確8/独自7/分かりやすさ8/薄さ8",
+      "id": 55,
+      "at": "2026-12-31T22:04:53.959Z"
     }
   ]
 }

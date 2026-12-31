@@ -1,0 +1,9 @@
+{"file":"public/files/weighted-average-sumproduct.xlsx","checks":[
+{"sheet":"仕入","cell":"G2","expected":440},
+{"sheet":"仕入","cell":"G3","expected":106000},
+{"sheet":"仕入","cell":"G4","expected":300},
+{"sheet":"仕入","cell":"G5","expected":353},
+{"sheet":"仕入","cell":"G6","expected":233},
+{"sheet":"仕入","cell":"G7","expected":473},
+{"sheet":"仕入","cell":"G8","expected":"該当なし"}
+]}
