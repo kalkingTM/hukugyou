@@ -1,0 +1,16 @@
+{"file":"public/files/achievement-rate-color.xlsx","checks":[
+{"sheet":"達成率","cell":"D2","expected":1.08},
+{"sheet":"達成率","cell":"D3","expected":1},
+{"sheet":"達成率","cell":"D4","expected":0.85},
+{"sheet":"達成率","cell":"D5","expected":0.75},
+{"sheet":"達成率","cell":"D6","expected":1.1},
+{"sheet":"達成率","cell":"D7","expected":0.8},
+{"sheet":"達成率","cell":"D9","expected":0.9},
+{"sheet":"達成率","cell":"E2","expected":"達成"},
+{"sheet":"達成率","cell":"E3","expected":"達成"},
+{"sheet":"達成率","cell":"E4","expected":"あと一歩"},
+{"sheet":"達成率","cell":"E5","expected":"未達"},
+{"sheet":"達成率","cell":"E7","expected":"あと一歩"},
+{"sheet":"達成率","cell":"E8","expected":"目標なし"},
+{"sheet":"達成率","cell":"E9","expected":"あと一歩"}
+]}
